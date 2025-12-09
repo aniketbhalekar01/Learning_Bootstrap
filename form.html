@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Controls</title>
+    <link rel="stylesheet" href="bootstrap_files/bootstrap-5.3.3-dist/css/bootstrap.min.css">
+    <style>
+        .container {
+            margin-top: 30px;
+            border: 1px solid orangered;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <form action="#">
+            <label for="username" class="form-label">Username</label>
+            <input type="text" class="form-control" id="username" placeholder="Enter Username">
+            <div class="form-text">
+                your username cannot be same as your aadhar 
+            </div>
+            <label for="password" class="form-label">Password</label>
+            <input type="password" class="form-control" id="password" placeholder="Enter Password">
+            <div class="form-text">
+                your password must be 8-10 characters
+            </div>
+            <label for="mob" class="form-label">Mobile</label>
+            <input type="number" id="mob" class="form-control form-control-lg" placeholder="Enter Mobile No">
+            <label for="pin" class="form-label">Pincode</label>
+            <input type="number" id="pin" placeholder="Enter Pincode" class="form-control form-control-sm">
+        </form>
+    </div>
+
+</body>
+
+</html>
