@@ -11,26 +11,139 @@
             margin-top: 30px;
             border: 1px solid orangered;
         }
+
+        input:focus {
+            box-shadow: none;
+            outline: none;
+            border: none;
+        }
     </style>
 </head>
 
 <body>
     <div class="container">
-        <form action="#">
-            <label for="username" class="form-label">Username</label>
-            <input type="text" class="form-control" id="username" placeholder="Enter Username">
-            <div class="form-text">
-                your username cannot be same as your aadhar 
+        <h2 class="text-center">Form in Bootstrap</h2>
+        <form>
+            <div class="mb-3">
+                <label for="name" class="form-label">Name :</label>
+                <input type="text" id="name" name="name" placeholder="Enter Name" class="form-control">
             </div>
-            <label for="password" class="form-label">Password</label>
-            <input type="password" class="form-control" id="password" placeholder="Enter Password">
-            <div class="form-text">
-                your password must be 8-10 characters
+            <div class="mb-3">
+                <label for="email" class="form-label">Email :</label>
+                <input type="email" id="email" name="email" placeholder="Enter Email" class="form-control">
             </div>
-            <label for="mob" class="form-label">Mobile</label>
-            <input type="number" id="mob" class="form-control form-control-lg" placeholder="Enter Mobile No">
-            <label for="pin" class="form-label">Pincode</label>
-            <input type="number" id="pin" placeholder="Enter Pincode" class="form-control form-control-sm">
+            <div class="mb-3">
+                <label for="pass" class="form-label">Password :</label>
+                <input type="password" id="pass" name="pass" placeholder="Enter Password" class="form-control">
+            </div>
+            <h4 class="text-center">Sizing</h4>
+            <div class="mb-3">
+                <label for="mob" class="form-label">Mobile :</label>
+                <input type="number" id="mob" name="mob" placeholder="Enter Mobile Number"
+                    class="form-control form-control-lg">
+            </div>
+            <div class="mb-3">
+                <label for="aadhar" class="form-label">Aadhar Number :</label>
+                <input type="number" id="aadhar" name="aadhar" placeholder="Enter aadhar Number"
+                    class="form-control form-control-sm">
+            </div>
+            <h4 class="text-center">Form Text</h4>
+            <div class="mb-3">
+                <label for="password" class="form-label">Password :</label>
+                <input type="password" id="password" name="password" placeholder="Enter Password" class="form-control">
+                <div class="form-text">
+                    Your Password must contain 8 characters,symbols,numbers & one special symbol
+                </div>
+            </div>
+            <div class="mb-3">
+                <label for="aadharNo" class="form-label">Aadhar No :</label>
+                <input type="number" id="aadharNo" name="aadharNo" class="form-control-plaintext" value="2879787757675"
+                    readonly>
+            </div>
+            <h4 class="text-center">File</h4>
+            <div class="mb-3">
+                <label for="photo" class="form-label">Upload Your Photo :</label>
+                <input type="file" id="photo" name="photo" class="form-control">
+            </div>
+            <div class="mb-3">
+                <label for="income" class="form-label">Upload Income Certificate :</label>
+                <input type="file" id="income" name="income" class="form-control" multiple>
+            </div>
+            <h4 class="text-center">Datalist</h4>
+            <div class="mb-3">
+                <label for="player" class="form-label">Search Player</label>
+                <input id="player" name="player" placeholder="Search Player...." list="playerList" class="form-control">
+                <datalist id="playerList">
+                    <option value="ms dhoni">
+                    <option value="virat kohli">
+                    <option value="rohit sharma">
+                </datalist>
+            </div>
+            <h2 class="text-center">Form Select</h2>
+            <div class="mb-3">
+                <label for="city" class="form-label">Select City :</label>
+                <select name="city" id="city" class="form-select">
+                    <option value="pune" selected>Pune</option>
+                    <option value="mumbai">Mumbai</option>
+                    <option value="delhi">Delhi</option>
+                    <option value="nashik">Nashik</option>
+                </select>
+            </div>
+            <h4>Sizing in Select</h4>
+            <div class="mb-3">
+                <label for="food">Select Your Fav Food</label>
+                <select name="food" id="food" class="form-select form-select-lg">
+                    <option value="panipuri" selected>Panipuri</option>
+                    <option value="bhel">Bhel</option>
+                    <option value="icecream">Icecream</option>
+                </select>
+            </div>
+            <h2>Checkbox & Radios</h2>
+            <div class="mb-3">
+                <div class="form-check">
+                    <input type="checkbox" id="java" name="java" class="form-check-input">
+                    <label for="java" class="form-check-label">Java</label>
+                </div>
+                <div class="form-check">
+                    <input type="checkbox" id="dotnet" name="dotnet" class="form-check-input">
+                    <label for="dotnot" class="form-label">Dot Not</label>
+                </div>
+            </div>
+
+            <div class="mb-3">
+                <div class="form-check">
+                    <input type="radio" id="male" name="gender" class="form-check-input">
+                    <label for="male" class="form-check-label">Male</label>
+                </div>
+                <div class="form-check">
+                    <input type="radio" id="female" name="gender" class="form-check-input">
+                    <label for="female" class="form-check-label">Female</label>
+                </div>
+                <div class="form-check">
+                    <input type="radio" id="other" name="gender" class="form-check-input">
+                    <label for="other" class="form-check-label">Other</label>
+                </div>
+            </div>
+            <h4>Switches</h4>
+            <div class="mb-3">
+                <div class="form-check form-switch">
+                    <input type="checkbox" id="theme" role="switch" class="form-check-input">
+                    <label for="theme">Change Theme</label>
+                </div>
+                <div class="form-check form-switch">
+                    <input type="checkbox" id="onOf" role="switch" class="form-check-input">
+                    <label for="onOf" class="form-check-label">On / Of</label>
+                </div>
+            </div>
+            <h4>Range</h4>
+            <div class="mb-3">
+                <label for="rate" class="form-label">Give us Rating</label>
+                <input type="range" id="rate" name="rating" class="form-range">
+            </div>
+            <div class="mb-3">
+                <label for="range" class="form-label">Range</label>
+                <input type="range" class="form-range" min="0" max="100" step="10">
+            </div>
         </form>
     </div>
 
